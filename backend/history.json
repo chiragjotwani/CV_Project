@@ -1,0 +1,108 @@
+[
+  {
+    "id": "33a507f0-b3e1-4f5d-898f-8c470dfbd68d",
+    "filename": "f44cb576-cf2c-457c-b849-7e0fe39fcf6c.jpg",
+    "original_name": "marssonia-leaf-spot-on-euonymus-grabowski.jpg",
+    "timestamp": "2026-04-12T17:17:42.564Z",
+    "prediction": {
+      "predicted_class": "Corn___healthy",
+      "confidence": 84.16,
+      "top_predictions": [
+        {
+          "class": "Corn___healthy",
+          "confidence": 84.16,
+          "plant": "Corn",
+          "disease": "Healthy",
+          "is_healthy": true,
+          "severity": "none",
+          "color": "#22c55e",
+          "icon": "✅",
+          "description": "The plant appears healthy with no visible signs of disease."
+        },
+        {
+          "class": "Tomato___Spider_mites Two-spotted_spider_mite",
+          "confidence": 65.79,
+          "plant": "Tomato",
+          "disease": "Spider mites Two-spotted spider mite",
+          "is_healthy": false,
+          "severity": "moderate",
+          "color": "#eab308",
+          "icon": "⚠️",
+          "description": "Tiny pests causing stippled, yellowed leaves with fine webbing."
+        },
+        {
+          "class": "Grape___healthy",
+          "confidence": 35.99,
+          "plant": "Grape",
+          "disease": "Healthy",
+          "is_healthy": true,
+          "severity": "none",
+          "color": "#22c55e",
+          "icon": "✅",
+          "description": "The plant appears healthy with no visible signs of disease."
+        }
+      ],
+      "is_demo": true,
+      "plant": "Corn",
+      "disease": "Healthy",
+      "is_healthy": true,
+      "severity": "none",
+      "color": "#22c55e",
+      "icon": "✅",
+      "description": "The plant appears healthy with no visible signs of disease."
+    }
+  },
+  {
+    "id": "9ebf6088-031e-44bb-86c8-f2bbc47fc284",
+    "filename": "58f50180-4699-49c0-9fb9-6225f9b5692b.jpg",
+    "original_name": "marssonia-leaf-spot-on-euonymus-grabowski.jpg",
+    "timestamp": "2026-04-12T17:17:16.659Z",
+    "prediction": {
+      "predicted_class": "Strawberry___healthy",
+      "confidence": 79.77,
+      "top_predictions": [
+        {
+          "class": "Strawberry___healthy",
+          "confidence": 79.77,
+          "plant": "Strawberry",
+          "disease": "Healthy",
+          "is_healthy": true,
+          "severity": "none",
+          "color": "#22c55e",
+          "icon": "✅",
+          "description": "The plant appears healthy with no visible signs of disease."
+        },
+        {
+          "class": "Squash___Powdery_mildew",
+          "confidence": 50.04,
+          "plant": "Squash",
+          "disease": "Powdery mildew",
+          "is_healthy": false,
+          "severity": "moderate",
+          "color": "#eab308",
+          "icon": "⚠️",
+          "description": "White powdery fungal growth on leaf surfaces."
+        },
+        {
+          "class": "Apple___Black_rot",
+          "confidence": 29.41,
+          "plant": "Apple",
+          "disease": "Black rot",
+          "is_healthy": false,
+          "severity": "high",
+          "color": "#ef4444",
+          "icon": "🔴",
+          "description": "Serious fungal disease causing leaf spots and fruit rot."
+        }
+      ],
+      "is_demo": true,
+      "plant": "Strawberry",
+      "disease": "Healthy",
+      "is_healthy": true,
+      "severity": "none",
+      "color": "#22c55e",
+      "icon": "✅",
+      "description": "The plant appears healthy with no visible signs of disease."
+    }
+  }
+]
